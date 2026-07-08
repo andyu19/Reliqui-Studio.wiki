@@ -18,6 +18,15 @@
 
 - **[FAQ](FAQ)** — languages, compatibility, backups, exporting.
 
+## 💛 Support the project
+
+Reliqui Studio is free and always will be. If it saved you time, you can buy me a coffee:
+
+- **[Buy Me a Coffee](https://buymeacoffee.com/andyu19)**
+- **[PayPal](https://www.paypal.com/donate/?hosted_button_id=2KM7ZRKDRW8C8)**
+
+(Same links as the 💛 button inside the app.)
+
 ---
 
 Found a bug or have a suggestion? Open an [issue](https://github.com/andyu19/Reliqui-Studio/issues).

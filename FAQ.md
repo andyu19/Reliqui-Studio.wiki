@@ -36,3 +36,7 @@ Not officially — the installer targets Windows 10/11 64-bit. The exported *gam
 ### I found a bug!
 
 Open an [issue](https://github.com/andyu19/Reliqui-Studio/issues) with what you did, what happened, and a screenshot if possible.
+
+### Can I support the project?
+
+Reliqui Studio is free and always will be. If you'd like to chip in, there's a [Buy Me a Coffee](https://buymeacoffee.com/andyu19) page and a [PayPal donation link](https://www.paypal.com/donate/?hosted_button_id=2KM7ZRKDRW8C8) — same ones as the 💛 button inside the app.
