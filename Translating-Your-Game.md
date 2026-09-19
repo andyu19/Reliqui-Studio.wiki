@@ -9,14 +9,17 @@ Two different things share the word "language" here, and it helps to keep them a
 
 ## How it works
 
-1. Open **Search → 🌐 Translate**. The tool scans the whole project — every event on every map, the
-   common events and the message commands inside them — and lists each text it finds.
+1. Open **Search → 🌐 Translate** and press **Scan the whole project**. The tool reads the message
+   boxes of every event on every map — well over a thousand lines in a mid-sized project — and lists
+   each one with the event it came from.
 2. The table shows the original text and an editable translation next to it. You type; there is no
    separate export/import round trip.
 3. Use the search box to jump to a phrase, and work through the list at your own pace.
 
 ## Notes
 
+- **Scope:** map dialogue only, for now. Common events and strings inside scripts (`_INTL` in Ruby)
+  are not scanned yet — those are still edited in their own tabs.
 - The BES base engine ships its own content (moves, items, system messages) in Spanish. The
   translator is for **your** project's content; base-engine strings live in the engine's own message
   files.
