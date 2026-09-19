@@ -15,11 +15,11 @@ The sidebar groups everything in six sections; some have sub-tabs that appear at
 | Section | What you edit |
 |---|---|
 | **Home** | Project switcher, game settings (⚙), export, version history (Git), health check |
-| **Pokédex** (+ Types) | Species: data, stats, moves, evolutions, sprites — plus ✨ shiny variants, 🧬 forms and the fakemon wizard. Clickable type chart |
-| **Maps** (+ Encounters) | Tile painting (up to 8 layers, undo, paint bucket, copy/paste), events with 1-click recipes, the World canvas for map connections, wild encounters |
+| **Pokédex** (+ Types, Animations) | Species: data, stats, moves, evolutions, sprites — plus ✨ shiny variants, 🧬 forms and the fakemon wizard. Clickable type chart. 🎬 Battle animation editor |
+| **Maps** (+ Encounters) | Tile painting (up to 8 layers, undo, paint bucket, rectangle brush, copy/paste), the tileset and autotile dialog, events with 1-click recipes — draggable and duplicable — the World canvas for map connections, wild encounters |
 | **Characters** | Player characters, trainer types, trainers and their teams |
-| **Data** (+ Scripts) | Items, moves (with the effect picker), abilities, balance calculator; the full Ruby script editor with global search |
-| **Search** (+ Notes, Gallery) | Project-wide search with jump-to-result, notes/to-dos, sprite gallery |
+| **Data** (+ Quests, Scripts) | Items, moves (with the effect picker), abilities, balance calculator; the 🧭 quest editor; the full Ruby script editor with global search |
+| **Search** (+ Notes, Gallery, Translate) | Project-wide search with jump-to-result, notes/to-dos, sprite gallery, 🌐 translator for your game's own texts |
 
 ## Golden rules
 
@@ -29,6 +29,9 @@ The sidebar groups everything in six sections; some have sub-tabs that appear at
 
 ## Next steps
 
+- Draw your first map: [Map Editor](Map-Editor).
+- Build a quest log: [Quests](Quests).
+- Turn on a follower, visible encounters or Nuzlocke rules: [Game Modes & Systems](Game-Modes-and-Systems).
 - Give a species alternative shinies: [Shiny Variants](Shiny-Variants).
 - Create your own regional variant: [Custom Forms & Regional Variants](Custom-Forms).
 - Turn off megas/dynamax or tune the engine: [Game Settings & Battle Mechanics](Game-Settings).

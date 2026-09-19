@@ -5,7 +5,7 @@
 They're two different things:
 
 - The **tool's interface** is fully translated: English, Spanish, German, French, Portuguese and Italian (selector in the sidebar).
-- The **game content** comes from the BES base engine (a Spanish Essentials edition): move names, item descriptions, system dialogue… That content belongs to *your game's data* — you can edit all of it from the tool (Pokédex, Data tabs, Scripts), and translating it is a per-project effort, not a tool setting.
+- The **game content** comes from the BES base engine (a Spanish Essentials edition): move names, item descriptions, system dialogue… That content belongs to *your game's data* — you can edit all of it from the tool (Pokédex, Data tabs, Scripts). For the dialogue and event texts of your own project there is a dedicated tab: see [Translating Your Game](Translating-Your-Game).
 
 ### Is my project still compatible with RPG Maker XP?
 
@@ -28,6 +28,26 @@ Yes — **Home → ⚙ Game settings → Battle mechanics**, one checkbox each. 
 ### Can I make my own regional variants?
 
 Yes — **Pokédex → 🧬 Forms**, including maps where wild Pokémon spawn with the form. See [Custom Forms](Custom-Forms).
+
+### How do I add a new autotile?
+
+Copy its PNG into your project's `Graphics/Autotiles` folder, then open a map and press **🧱 Tileset**
+in the palette: the new file appears in the seven autotile slots, with a preview. RPG Maker XP is not
+needed. See [Map Editor](Map-Editor).
+
+### I installed a plugin that adds species and the Pokédex doesn't show them
+
+It does as of 1.2.1. Plugins that follow the standard Essentials convention
+(`pokemon_base_<plugin>.txt` / `pokemon_forms_<plugin>.txt`, like the Generation 9 Pack) are merged
+into the species list, and editing one of those species writes back to the file it came from. If your
+species still don't appear, check that the files are in `PBS/` and named that way.
+
+### Does the map editor autosave?
+
+Only if you turn it on — it ships off. **Home → 💾 Map editor autosave**, then pick an interval. It
+skips saving while you are mid-stroke and switches itself off if the map changed outside the Studio.
+Do not confuse it with the game's own silent autosave, which is a feature *for players*
+(⚙ Game settings → Quality of life).
 
 ### Does it run on Linux/macOS?
 

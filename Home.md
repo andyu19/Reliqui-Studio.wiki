@@ -9,8 +9,13 @@
 
 ## Guides
 
+- **[Map Editor](Map-Editor)** — tiles, layers, the tileset and autotile dialog, events and autosave.
+- **[Battle Animation Editor](Battle-Animations)** — frames, cells and the live preview *(new in 1.2.1)*.
+- **[Quests](Quests)** — the pause-menu quest log with ordered stages *(new in 1.2.1)*.
+- **[Translating Your Game](Translating-Your-Game)** — the built-in scanner for your game's own texts *(new in 1.2.1)*.
+- **[Game Modes & Systems](Game-Modes-and-Systems)** — follower, visible encounters, Nuzlocke, Pokédex tasks, quality of life *(new in 1.2.1)*.
 - **[Shiny Variants](Shiny-Variants)** — alternative shinies with conditions and the palette editor.
-- **[Custom Forms & Regional Variants](Custom-Forms)** — alternate forms with their own data, sprites and spawn maps *(new in 1.1.0)*.
+- **[Custom Forms & Regional Variants](Custom-Forms)** — alternate forms with their own data, sprites and spawn maps.
 - **[Game Settings & Battle Mechanics](Game-Settings)** — window, start point, mega/dynamax toggles, level scaling, seasons, travel.
 - **[Installing Plugins](Installing-Plugins)** — adding Essentials script plugins to your game.
 
